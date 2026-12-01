@@ -1,0 +1,84 @@
+name: Run
+
+on:
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: 'دلیل اجرا (اختیاری)'
+        required: false
+        default: 'manual run'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bale-bot
+  cancel-in-progress: false
+
+jobs:
+  run-bot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests
+
+      - name: Write app.py from secret
+        env:
+          SECRET_FOUNDED_PYTHON_PY_FILE_BALE: ${{ secrets.SECRET_FOUNDED_PYTHON_PY_FILE_BALE }}
+        run: |
+          if [ -z "$SECRET_FOUNDED_PYTHON_PY_FILE_BALE" ]; then
+            echo "❌ Secret خالی است!"
+            exit 1
+          fi
+          printf '%s' "$SECRET_FOUNDED_PYTHON_PY_FILE_BALE" > app.py
+          echo "✅ app.py نوشته شد ($(wc -l < app.py) خط)"
+
+      - name: Ensure state files exist
+        run: |
+          [ -f bale_saved_files.json ] || echo '{}' > bale_saved_files.json
+          [ -f githubdownstate.json ] || echo '{"users":{}}' > githubdownstate.json
+          echo "📦 فایل‌های state فعلی:"
+          ls -la bale_saved_files.json githubdownstate.json
+
+      - name: Run bot
+        run: |
+          python app.py
+
+      - name: Commit and push state files
+        if: always()
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          git add bale_saved_files.json githubdownstate.json
+
+          if git diff --cached --quiet; then
+            echo "ℹ️ تغییری در state نیست، commit لازم نیست."
+          else
+            git commit -m "🤖 update bot state [skip ci]"
+            for i in 1 2 3; do
+              if git push origin HEAD:main; then
+                echo "✅ state به main push شد."
+                break
+              else
+                echo "⚠️ push رد شد، تلاش $i از 3: rebase و دوباره..."
+                git pull --rebase origin main
+                sleep 3
+              fi
+            done
+          fi
