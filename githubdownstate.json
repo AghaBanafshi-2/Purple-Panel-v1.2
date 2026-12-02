@@ -1,8 +1,982 @@
 {
   "users": {
     "448424297": {
-      "owner": "Github",
-      "repo": "github"
+      "owner": "Patterniha",
+      "repo": "Pattn",
+      "asset_map": {
+        "1": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-64-aot.zip",
+          "name": "PattN-linux-64-aot.zip"
+        },
+        "2": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-64-aot.zip.sig",
+          "name": "PattN-linux-64-aot.zip.sig"
+        },
+        "3": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-64-WebAPI-update.zip",
+          "name": "PattN-linux-64-WebAPI-update.zip"
+        },
+        "4": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-64-WebAPI-update.zip.sig",
+          "name": "PattN-linux-64-WebAPI-update.zip.sig"
+        },
+        "5": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-64-WebAPI.zip",
+          "name": "PattN-linux-64-WebAPI.zip"
+        },
+        "6": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-64-WebAPI.zip.sig",
+          "name": "PattN-linux-64-WebAPI.zip.sig"
+        },
+        "7": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-64.deb",
+          "name": "PattN-linux-64.deb"
+        },
+        "8": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-64.deb.sig",
+          "name": "PattN-linux-64.deb.sig"
+        },
+        "9": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-64.zip",
+          "name": "PattN-linux-64.zip"
+        },
+        "10": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-64.zip.sig",
+          "name": "PattN-linux-64.zip.sig"
+        },
+        "11": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-86.deb",
+          "name": "PattN-linux-86.deb"
+        },
+        "12": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-86.deb.sig",
+          "name": "PattN-linux-86.deb.sig"
+        },
+        "13": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-arch-64.pkg.tar.zst",
+          "name": "PattN-linux-arch-64.pkg.tar.zst"
+        },
+        "14": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-arch-64.pkg.tar.zst.sig",
+          "name": "PattN-linux-arch-64.pkg.tar.zst.sig"
+        },
+        "15": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-arm64-aot.zip",
+          "name": "PattN-linux-arm64-aot.zip"
+        },
+        "16": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-arm64-aot.zip.sig",
+          "name": "PattN-linux-arm64-aot.zip.sig"
+        },
+        "17": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-arm64-WebAPI-update.zip",
+          "name": "PattN-linux-arm64-WebAPI-update.zip"
+        },
+        "18": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-arm64-WebAPI-update.zip.sig",
+          "name": "PattN-linux-arm64-WebAPI-update.zip.sig"
+        },
+        "19": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-arm64-WebAPI.zip",
+          "name": "PattN-linux-arm64-WebAPI.zip"
+        },
+        "20": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-arm64-WebAPI.zip.sig",
+          "name": "PattN-linux-arm64-WebAPI.zip.sig"
+        },
+        "21": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-arm64.deb",
+          "name": "PattN-linux-arm64.deb"
+        },
+        "22": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-arm64.deb.sig",
+          "name": "PattN-linux-arm64.deb.sig"
+        },
+        "23": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-arm64.zip",
+          "name": "PattN-linux-arm64.zip"
+        },
+        "24": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-arm64.zip.sig",
+          "name": "PattN-linux-arm64.zip.sig"
+        },
+        "25": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-loong64.deb",
+          "name": "PattN-linux-loong64.deb"
+        },
+        "26": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-loong64.deb.sig",
+          "name": "PattN-linux-loong64.deb.sig"
+        },
+        "27": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-ppc64le.deb",
+          "name": "PattN-linux-ppc64le.deb"
+        },
+        "28": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-ppc64le.deb.sig",
+          "name": "PattN-linux-ppc64le.deb.sig"
+        },
+        "29": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-rhel-64.rpm",
+          "name": "PattN-linux-rhel-64.rpm"
+        },
+        "30": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-rhel-64.rpm.sig",
+          "name": "PattN-linux-rhel-64.rpm.sig"
+        },
+        "31": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-rhel-86.rpm",
+          "name": "PattN-linux-rhel-86.rpm"
+        },
+        "32": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-rhel-86.rpm.sig",
+          "name": "PattN-linux-rhel-86.rpm.sig"
+        },
+        "33": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-rhel-arm64.rpm",
+          "name": "PattN-linux-rhel-arm64.rpm"
+        },
+        "34": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-rhel-arm64.rpm.sig",
+          "name": "PattN-linux-rhel-arm64.rpm.sig"
+        },
+        "35": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-rhel-loong64.rpm",
+          "name": "PattN-linux-rhel-loong64.rpm"
+        },
+        "36": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-rhel-loong64.rpm.sig",
+          "name": "PattN-linux-rhel-loong64.rpm.sig"
+        },
+        "37": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-rhel-ppc64le.rpm",
+          "name": "PattN-linux-rhel-ppc64le.rpm"
+        },
+        "38": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-rhel-ppc64le.rpm.sig",
+          "name": "PattN-linux-rhel-ppc64le.rpm.sig"
+        },
+        "39": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-rhel-riscv64.rpm",
+          "name": "PattN-linux-rhel-riscv64.rpm"
+        },
+        "40": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-rhel-riscv64.rpm.sig",
+          "name": "PattN-linux-rhel-riscv64.rpm.sig"
+        },
+        "41": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-riscv64.deb",
+          "name": "PattN-linux-riscv64.deb"
+        },
+        "42": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-linux-riscv64.deb.sig",
+          "name": "PattN-linux-riscv64.deb.sig"
+        },
+        "43": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-macos-64-aot.zip",
+          "name": "PattN-macos-64-aot.zip"
+        },
+        "44": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-macos-64-aot.zip.sig",
+          "name": "PattN-macos-64-aot.zip.sig"
+        },
+        "45": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-macos-64.dmg",
+          "name": "PattN-macos-64.dmg"
+        },
+        "46": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-macos-64.dmg.sig",
+          "name": "PattN-macos-64.dmg.sig"
+        },
+        "47": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-macos-64.zip",
+          "name": "PattN-macos-64.zip"
+        },
+        "48": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-macos-64.zip.sig",
+          "name": "PattN-macos-64.zip.sig"
+        },
+        "49": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-macos-arm64-aot.zip",
+          "name": "PattN-macos-arm64-aot.zip"
+        },
+        "50": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-macos-arm64-aot.zip.sig",
+          "name": "PattN-macos-arm64-aot.zip.sig"
+        },
+        "51": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-macos-arm64.dmg",
+          "name": "PattN-macos-arm64.dmg"
+        },
+        "52": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-macos-arm64.dmg.sig",
+          "name": "PattN-macos-arm64.dmg.sig"
+        },
+        "53": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-macos-arm64.zip",
+          "name": "PattN-macos-arm64.zip"
+        },
+        "54": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-macos-arm64.zip.sig",
+          "name": "PattN-macos-arm64.zip.sig"
+        },
+        "55": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-public-key.asc",
+          "name": "PattN-public-key.asc"
+        },
+        "56": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-windows-64-desktop-aot.zip",
+          "name": "PattN-windows-64-desktop-aot.zip"
+        },
+        "57": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-windows-64-desktop-aot.zip.sig",
+          "name": "PattN-windows-64-desktop-aot.zip.sig"
+        },
+        "58": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-windows-64-desktop.zip",
+          "name": "PattN-windows-64-desktop.zip"
+        },
+        "59": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-windows-64-desktop.zip.sig",
+          "name": "PattN-windows-64-desktop.zip.sig"
+        },
+        "60": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-windows-64-WebAPI-update.zip",
+          "name": "PattN-windows-64-WebAPI-update.zip"
+        },
+        "61": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-windows-64-WebAPI-update.zip.sig",
+          "name": "PattN-windows-64-WebAPI-update.zip.sig"
+        },
+        "62": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-windows-64-WebAPI.zip",
+          "name": "PattN-windows-64-WebAPI.zip"
+        },
+        "63": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-windows-64-WebAPI.zip.sig",
+          "name": "PattN-windows-64-WebAPI.zip.sig"
+        },
+        "64": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-windows-64.zip",
+          "name": "PattN-windows-64.zip"
+        },
+        "65": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-windows-64.zip.sig",
+          "name": "PattN-windows-64.zip.sig"
+        },
+        "66": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-windows-86-desktop.zip",
+          "name": "PattN-windows-86-desktop.zip"
+        },
+        "67": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-windows-86-desktop.zip.sig",
+          "name": "PattN-windows-86-desktop.zip.sig"
+        },
+        "68": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-windows-86.zip",
+          "name": "PattN-windows-86.zip"
+        },
+        "69": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-windows-86.zip.sig",
+          "name": "PattN-windows-86.zip.sig"
+        },
+        "70": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-windows-arm64-desktop-aot.zip",
+          "name": "PattN-windows-arm64-desktop-aot.zip"
+        },
+        "71": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-windows-arm64-desktop-aot.zip.sig",
+          "name": "PattN-windows-arm64-desktop-aot.zip.sig"
+        },
+        "72": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-windows-arm64-desktop.zip",
+          "name": "PattN-windows-arm64-desktop.zip"
+        },
+        "73": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-windows-arm64-desktop.zip.sig",
+          "name": "PattN-windows-arm64-desktop.zip.sig"
+        },
+        "74": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-windows-arm64-WebAPI-update.zip",
+          "name": "PattN-windows-arm64-WebAPI-update.zip"
+        },
+        "75": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-windows-arm64-WebAPI-update.zip.sig",
+          "name": "PattN-windows-arm64-WebAPI-update.zip.sig"
+        },
+        "76": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-windows-arm64-WebAPI.zip",
+          "name": "PattN-windows-arm64-WebAPI.zip"
+        },
+        "77": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-windows-arm64-WebAPI.zip.sig",
+          "name": "PattN-windows-arm64-WebAPI.zip.sig"
+        },
+        "78": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-windows-arm64.zip",
+          "name": "PattN-windows-arm64.zip"
+        },
+        "79": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/PattN-windows-arm64.zip.sig",
+          "name": "PattN-windows-arm64.zip.sig"
+        },
+        "80": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/WebAPI-update.json",
+          "name": "WebAPI-update.json"
+        },
+        "81": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P45/WebAPI-update.json.sig",
+          "name": "WebAPI-update.json.sig"
+        },
+        "82": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-64-aot.zip",
+          "name": "PattN-linux-64-aot.zip"
+        },
+        "83": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-64-aot.zip.sig",
+          "name": "PattN-linux-64-aot.zip.sig"
+        },
+        "84": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-64-WebAPI-update.zip",
+          "name": "PattN-linux-64-WebAPI-update.zip"
+        },
+        "85": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-64-WebAPI-update.zip.sig",
+          "name": "PattN-linux-64-WebAPI-update.zip.sig"
+        },
+        "86": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-64-WebAPI.zip",
+          "name": "PattN-linux-64-WebAPI.zip"
+        },
+        "87": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-64-WebAPI.zip.sig",
+          "name": "PattN-linux-64-WebAPI.zip.sig"
+        },
+        "88": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-64.deb",
+          "name": "PattN-linux-64.deb"
+        },
+        "89": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-64.deb.sig",
+          "name": "PattN-linux-64.deb.sig"
+        },
+        "90": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-64.zip",
+          "name": "PattN-linux-64.zip"
+        },
+        "91": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-64.zip.sig",
+          "name": "PattN-linux-64.zip.sig"
+        },
+        "92": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-86.deb",
+          "name": "PattN-linux-86.deb"
+        },
+        "93": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-86.deb.sig",
+          "name": "PattN-linux-86.deb.sig"
+        },
+        "94": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-arch-64.pkg.tar.zst",
+          "name": "PattN-linux-arch-64.pkg.tar.zst"
+        },
+        "95": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-arch-64.pkg.tar.zst.sig",
+          "name": "PattN-linux-arch-64.pkg.tar.zst.sig"
+        },
+        "96": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-arm64-aot.zip",
+          "name": "PattN-linux-arm64-aot.zip"
+        },
+        "97": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-arm64-aot.zip.sig",
+          "name": "PattN-linux-arm64-aot.zip.sig"
+        },
+        "98": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-arm64-WebAPI-update.zip",
+          "name": "PattN-linux-arm64-WebAPI-update.zip"
+        },
+        "99": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-arm64-WebAPI-update.zip.sig",
+          "name": "PattN-linux-arm64-WebAPI-update.zip.sig"
+        },
+        "100": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-arm64-WebAPI.zip",
+          "name": "PattN-linux-arm64-WebAPI.zip"
+        },
+        "101": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-arm64-WebAPI.zip.sig",
+          "name": "PattN-linux-arm64-WebAPI.zip.sig"
+        },
+        "102": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-arm64.deb",
+          "name": "PattN-linux-arm64.deb"
+        },
+        "103": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-arm64.deb.sig",
+          "name": "PattN-linux-arm64.deb.sig"
+        },
+        "104": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-arm64.zip",
+          "name": "PattN-linux-arm64.zip"
+        },
+        "105": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-arm64.zip.sig",
+          "name": "PattN-linux-arm64.zip.sig"
+        },
+        "106": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-loong64.deb",
+          "name": "PattN-linux-loong64.deb"
+        },
+        "107": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-loong64.deb.sig",
+          "name": "PattN-linux-loong64.deb.sig"
+        },
+        "108": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-ppc64le.deb",
+          "name": "PattN-linux-ppc64le.deb"
+        },
+        "109": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-ppc64le.deb.sig",
+          "name": "PattN-linux-ppc64le.deb.sig"
+        },
+        "110": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-rhel-64.rpm",
+          "name": "PattN-linux-rhel-64.rpm"
+        },
+        "111": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-rhel-64.rpm.sig",
+          "name": "PattN-linux-rhel-64.rpm.sig"
+        },
+        "112": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-rhel-86.rpm",
+          "name": "PattN-linux-rhel-86.rpm"
+        },
+        "113": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-rhel-86.rpm.sig",
+          "name": "PattN-linux-rhel-86.rpm.sig"
+        },
+        "114": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-rhel-arm64.rpm",
+          "name": "PattN-linux-rhel-arm64.rpm"
+        },
+        "115": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-rhel-arm64.rpm.sig",
+          "name": "PattN-linux-rhel-arm64.rpm.sig"
+        },
+        "116": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-rhel-loong64.rpm",
+          "name": "PattN-linux-rhel-loong64.rpm"
+        },
+        "117": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-rhel-loong64.rpm.sig",
+          "name": "PattN-linux-rhel-loong64.rpm.sig"
+        },
+        "118": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-rhel-ppc64le.rpm",
+          "name": "PattN-linux-rhel-ppc64le.rpm"
+        },
+        "119": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-rhel-ppc64le.rpm.sig",
+          "name": "PattN-linux-rhel-ppc64le.rpm.sig"
+        },
+        "120": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-rhel-riscv64.rpm",
+          "name": "PattN-linux-rhel-riscv64.rpm"
+        },
+        "121": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-rhel-riscv64.rpm.sig",
+          "name": "PattN-linux-rhel-riscv64.rpm.sig"
+        },
+        "122": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-riscv64.deb",
+          "name": "PattN-linux-riscv64.deb"
+        },
+        "123": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-linux-riscv64.deb.sig",
+          "name": "PattN-linux-riscv64.deb.sig"
+        },
+        "124": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-macos-64-aot.zip",
+          "name": "PattN-macos-64-aot.zip"
+        },
+        "125": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-macos-64-aot.zip.sig",
+          "name": "PattN-macos-64-aot.zip.sig"
+        },
+        "126": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-macos-64.dmg",
+          "name": "PattN-macos-64.dmg"
+        },
+        "127": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-macos-64.dmg.sig",
+          "name": "PattN-macos-64.dmg.sig"
+        },
+        "128": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-macos-64.zip",
+          "name": "PattN-macos-64.zip"
+        },
+        "129": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-macos-64.zip.sig",
+          "name": "PattN-macos-64.zip.sig"
+        },
+        "130": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-macos-arm64-aot.zip",
+          "name": "PattN-macos-arm64-aot.zip"
+        },
+        "131": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-macos-arm64-aot.zip.sig",
+          "name": "PattN-macos-arm64-aot.zip.sig"
+        },
+        "132": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-macos-arm64.dmg",
+          "name": "PattN-macos-arm64.dmg"
+        },
+        "133": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-macos-arm64.dmg.sig",
+          "name": "PattN-macos-arm64.dmg.sig"
+        },
+        "134": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-macos-arm64.zip",
+          "name": "PattN-macos-arm64.zip"
+        },
+        "135": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-macos-arm64.zip.sig",
+          "name": "PattN-macos-arm64.zip.sig"
+        },
+        "136": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-public-key.asc",
+          "name": "PattN-public-key.asc"
+        },
+        "137": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-windows-64-desktop-aot.zip",
+          "name": "PattN-windows-64-desktop-aot.zip"
+        },
+        "138": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-windows-64-desktop-aot.zip.sig",
+          "name": "PattN-windows-64-desktop-aot.zip.sig"
+        },
+        "139": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-windows-64-desktop.zip",
+          "name": "PattN-windows-64-desktop.zip"
+        },
+        "140": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-windows-64-desktop.zip.sig",
+          "name": "PattN-windows-64-desktop.zip.sig"
+        },
+        "141": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-windows-64-WebAPI-update.zip",
+          "name": "PattN-windows-64-WebAPI-update.zip"
+        },
+        "142": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-windows-64-WebAPI-update.zip.sig",
+          "name": "PattN-windows-64-WebAPI-update.zip.sig"
+        },
+        "143": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-windows-64-WebAPI.zip",
+          "name": "PattN-windows-64-WebAPI.zip"
+        },
+        "144": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-windows-64-WebAPI.zip.sig",
+          "name": "PattN-windows-64-WebAPI.zip.sig"
+        },
+        "145": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-windows-64.zip",
+          "name": "PattN-windows-64.zip"
+        },
+        "146": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-windows-64.zip.sig",
+          "name": "PattN-windows-64.zip.sig"
+        },
+        "147": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-windows-86-desktop.zip",
+          "name": "PattN-windows-86-desktop.zip"
+        },
+        "148": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-windows-86-desktop.zip.sig",
+          "name": "PattN-windows-86-desktop.zip.sig"
+        },
+        "149": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-windows-86.zip",
+          "name": "PattN-windows-86.zip"
+        },
+        "150": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-windows-86.zip.sig",
+          "name": "PattN-windows-86.zip.sig"
+        },
+        "151": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-windows-arm64-desktop-aot.zip",
+          "name": "PattN-windows-arm64-desktop-aot.zip"
+        },
+        "152": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-windows-arm64-desktop-aot.zip.sig",
+          "name": "PattN-windows-arm64-desktop-aot.zip.sig"
+        },
+        "153": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-windows-arm64-desktop.zip",
+          "name": "PattN-windows-arm64-desktop.zip"
+        },
+        "154": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-windows-arm64-desktop.zip.sig",
+          "name": "PattN-windows-arm64-desktop.zip.sig"
+        },
+        "155": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-windows-arm64-WebAPI-update.zip",
+          "name": "PattN-windows-arm64-WebAPI-update.zip"
+        },
+        "156": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-windows-arm64-WebAPI-update.zip.sig",
+          "name": "PattN-windows-arm64-WebAPI-update.zip.sig"
+        },
+        "157": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-windows-arm64-WebAPI.zip",
+          "name": "PattN-windows-arm64-WebAPI.zip"
+        },
+        "158": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-windows-arm64-WebAPI.zip.sig",
+          "name": "PattN-windows-arm64-WebAPI.zip.sig"
+        },
+        "159": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-windows-arm64.zip",
+          "name": "PattN-windows-arm64.zip"
+        },
+        "160": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/PattN-windows-arm64.zip.sig",
+          "name": "PattN-windows-arm64.zip.sig"
+        },
+        "161": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/WebAPI-update.json",
+          "name": "WebAPI-update.json"
+        },
+        "162": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.2-P44/WebAPI-update.json.sig",
+          "name": "WebAPI-update.json.sig"
+        },
+        "163": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-64-aot.zip",
+          "name": "PattN-linux-64-aot.zip"
+        },
+        "164": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-64-aot.zip.sig",
+          "name": "PattN-linux-64-aot.zip.sig"
+        },
+        "165": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-64-WebAPI-update.zip",
+          "name": "PattN-linux-64-WebAPI-update.zip"
+        },
+        "166": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-64-WebAPI-update.zip.sig",
+          "name": "PattN-linux-64-WebAPI-update.zip.sig"
+        },
+        "167": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-64-WebAPI.zip",
+          "name": "PattN-linux-64-WebAPI.zip"
+        },
+        "168": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-64-WebAPI.zip.sig",
+          "name": "PattN-linux-64-WebAPI.zip.sig"
+        },
+        "169": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-64.deb",
+          "name": "PattN-linux-64.deb"
+        },
+        "170": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-64.deb.sig",
+          "name": "PattN-linux-64.deb.sig"
+        },
+        "171": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-64.zip",
+          "name": "PattN-linux-64.zip"
+        },
+        "172": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-64.zip.sig",
+          "name": "PattN-linux-64.zip.sig"
+        },
+        "173": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-86.deb",
+          "name": "PattN-linux-86.deb"
+        },
+        "174": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-86.deb.sig",
+          "name": "PattN-linux-86.deb.sig"
+        },
+        "175": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-arch-64.pkg.tar.zst",
+          "name": "PattN-linux-arch-64.pkg.tar.zst"
+        },
+        "176": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-arch-64.pkg.tar.zst.sig",
+          "name": "PattN-linux-arch-64.pkg.tar.zst.sig"
+        },
+        "177": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-arm64-aot.zip",
+          "name": "PattN-linux-arm64-aot.zip"
+        },
+        "178": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-arm64-aot.zip.sig",
+          "name": "PattN-linux-arm64-aot.zip.sig"
+        },
+        "179": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-arm64-WebAPI-update.zip",
+          "name": "PattN-linux-arm64-WebAPI-update.zip"
+        },
+        "180": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-arm64-WebAPI-update.zip.sig",
+          "name": "PattN-linux-arm64-WebAPI-update.zip.sig"
+        },
+        "181": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-arm64-WebAPI.zip",
+          "name": "PattN-linux-arm64-WebAPI.zip"
+        },
+        "182": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-arm64-WebAPI.zip.sig",
+          "name": "PattN-linux-arm64-WebAPI.zip.sig"
+        },
+        "183": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-arm64.deb",
+          "name": "PattN-linux-arm64.deb"
+        },
+        "184": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-arm64.deb.sig",
+          "name": "PattN-linux-arm64.deb.sig"
+        },
+        "185": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-arm64.zip",
+          "name": "PattN-linux-arm64.zip"
+        },
+        "186": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-arm64.zip.sig",
+          "name": "PattN-linux-arm64.zip.sig"
+        },
+        "187": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-loong64.deb",
+          "name": "PattN-linux-loong64.deb"
+        },
+        "188": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-loong64.deb.sig",
+          "name": "PattN-linux-loong64.deb.sig"
+        },
+        "189": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-ppc64le.deb",
+          "name": "PattN-linux-ppc64le.deb"
+        },
+        "190": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-ppc64le.deb.sig",
+          "name": "PattN-linux-ppc64le.deb.sig"
+        },
+        "191": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-rhel-64.rpm",
+          "name": "PattN-linux-rhel-64.rpm"
+        },
+        "192": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-rhel-64.rpm.sig",
+          "name": "PattN-linux-rhel-64.rpm.sig"
+        },
+        "193": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-rhel-86.rpm",
+          "name": "PattN-linux-rhel-86.rpm"
+        },
+        "194": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-rhel-86.rpm.sig",
+          "name": "PattN-linux-rhel-86.rpm.sig"
+        },
+        "195": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-rhel-arm64.rpm",
+          "name": "PattN-linux-rhel-arm64.rpm"
+        },
+        "196": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-rhel-arm64.rpm.sig",
+          "name": "PattN-linux-rhel-arm64.rpm.sig"
+        },
+        "197": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-rhel-loong64.rpm",
+          "name": "PattN-linux-rhel-loong64.rpm"
+        },
+        "198": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-rhel-loong64.rpm.sig",
+          "name": "PattN-linux-rhel-loong64.rpm.sig"
+        },
+        "199": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-rhel-ppc64le.rpm",
+          "name": "PattN-linux-rhel-ppc64le.rpm"
+        },
+        "200": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-rhel-ppc64le.rpm.sig",
+          "name": "PattN-linux-rhel-ppc64le.rpm.sig"
+        },
+        "201": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-rhel-riscv64.rpm",
+          "name": "PattN-linux-rhel-riscv64.rpm"
+        },
+        "202": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-rhel-riscv64.rpm.sig",
+          "name": "PattN-linux-rhel-riscv64.rpm.sig"
+        },
+        "203": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-riscv64.deb",
+          "name": "PattN-linux-riscv64.deb"
+        },
+        "204": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-linux-riscv64.deb.sig",
+          "name": "PattN-linux-riscv64.deb.sig"
+        },
+        "205": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-macos-64-aot.zip",
+          "name": "PattN-macos-64-aot.zip"
+        },
+        "206": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-macos-64-aot.zip.sig",
+          "name": "PattN-macos-64-aot.zip.sig"
+        },
+        "207": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-macos-64.dmg",
+          "name": "PattN-macos-64.dmg"
+        },
+        "208": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-macos-64.dmg.sig",
+          "name": "PattN-macos-64.dmg.sig"
+        },
+        "209": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-macos-64.zip",
+          "name": "PattN-macos-64.zip"
+        },
+        "210": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-macos-64.zip.sig",
+          "name": "PattN-macos-64.zip.sig"
+        },
+        "211": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-macos-arm64-aot.zip",
+          "name": "PattN-macos-arm64-aot.zip"
+        },
+        "212": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-macos-arm64-aot.zip.sig",
+          "name": "PattN-macos-arm64-aot.zip.sig"
+        },
+        "213": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-macos-arm64.dmg",
+          "name": "PattN-macos-arm64.dmg"
+        },
+        "214": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-macos-arm64.dmg.sig",
+          "name": "PattN-macos-arm64.dmg.sig"
+        },
+        "215": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-macos-arm64.zip",
+          "name": "PattN-macos-arm64.zip"
+        },
+        "216": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-macos-arm64.zip.sig",
+          "name": "PattN-macos-arm64.zip.sig"
+        },
+        "217": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-public-key.asc",
+          "name": "PattN-public-key.asc"
+        },
+        "218": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-windows-64-desktop-aot.zip",
+          "name": "PattN-windows-64-desktop-aot.zip"
+        },
+        "219": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-windows-64-desktop-aot.zip.sig",
+          "name": "PattN-windows-64-desktop-aot.zip.sig"
+        },
+        "220": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-windows-64-desktop.zip",
+          "name": "PattN-windows-64-desktop.zip"
+        },
+        "221": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-windows-64-desktop.zip.sig",
+          "name": "PattN-windows-64-desktop.zip.sig"
+        },
+        "222": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-windows-64-WebAPI-update.zip",
+          "name": "PattN-windows-64-WebAPI-update.zip"
+        },
+        "223": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-windows-64-WebAPI-update.zip.sig",
+          "name": "PattN-windows-64-WebAPI-update.zip.sig"
+        },
+        "224": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-windows-64-WebAPI.zip",
+          "name": "PattN-windows-64-WebAPI.zip"
+        },
+        "225": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-windows-64-WebAPI.zip.sig",
+          "name": "PattN-windows-64-WebAPI.zip.sig"
+        },
+        "226": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-windows-64.zip",
+          "name": "PattN-windows-64.zip"
+        },
+        "227": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-windows-64.zip.sig",
+          "name": "PattN-windows-64.zip.sig"
+        },
+        "228": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-windows-86-desktop.zip",
+          "name": "PattN-windows-86-desktop.zip"
+        },
+        "229": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-windows-86-desktop.zip.sig",
+          "name": "PattN-windows-86-desktop.zip.sig"
+        },
+        "230": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-windows-86.zip",
+          "name": "PattN-windows-86.zip"
+        },
+        "231": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-windows-86.zip.sig",
+          "name": "PattN-windows-86.zip.sig"
+        },
+        "232": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-windows-arm64-desktop-aot.zip",
+          "name": "PattN-windows-arm64-desktop-aot.zip"
+        },
+        "233": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-windows-arm64-desktop-aot.zip.sig",
+          "name": "PattN-windows-arm64-desktop-aot.zip.sig"
+        },
+        "234": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-windows-arm64-desktop.zip",
+          "name": "PattN-windows-arm64-desktop.zip"
+        },
+        "235": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-windows-arm64-desktop.zip.sig",
+          "name": "PattN-windows-arm64-desktop.zip.sig"
+        },
+        "236": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-windows-arm64-WebAPI-update.zip",
+          "name": "PattN-windows-arm64-WebAPI-update.zip"
+        },
+        "237": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-windows-arm64-WebAPI-update.zip.sig",
+          "name": "PattN-windows-arm64-WebAPI-update.zip.sig"
+        },
+        "238": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-windows-arm64-WebAPI.zip",
+          "name": "PattN-windows-arm64-WebAPI.zip"
+        },
+        "239": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-windows-arm64-WebAPI.zip.sig",
+          "name": "PattN-windows-arm64-WebAPI.zip.sig"
+        },
+        "240": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-windows-arm64.zip",
+          "name": "PattN-windows-arm64.zip"
+        },
+        "241": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/PattN-windows-arm64.zip.sig",
+          "name": "PattN-windows-arm64.zip.sig"
+        },
+        "242": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/WebAPI-update.json",
+          "name": "WebAPI-update.json"
+        },
+        "243": {
+          "url": "https://github.com/patterniha/PattN/releases/download/8.0.1-P43/WebAPI-update.json.sig",
+          "name": "WebAPI-update.json.sig"
+        }
+      }
     }
   }
 }
