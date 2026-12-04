@@ -1,0 +1,39 @@
+name: Build Vibe Bot
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Write bot file from secret
+        env:
+          BOT_CONTENT: ${{ secrets.SECRET_PAYAMRESAN_NEWS }}
+        run: |
+          if [ -z "$BOT_CONTENT" ]; then
+            echo "::error::Secret SECRET_PAYAMRESAN_NEWS خالی است یا تنظیم نشده."
+            exit 1
+          fi
+          printf '%s' "$BOT_CONTENT" > vibe_bot.py
+          echo "✅ فایل ساخته شد — $(wc -c < vibe_bot.py) بایت"
+          echo "--- ۵ خط اول ---"
+          head -n 5 vibe_bot.py
+
+      - name: Validate Python syntax
+        run: |
+          python -m py_compile vibe_bot.py
+          echo "✅ سینتکس پایتون معتبر است"
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: vibe_bot
+          path: vibe_bot.py
+          retention-days: 7
