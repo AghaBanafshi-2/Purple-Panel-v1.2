@@ -40,7 +40,7 @@ jobs:
           BOT_CONTENT: ${{ secrets.SECRET_GITHUB_FILES }}
         run: |
           if [ -z "$BOT_CONTENT" ]; then
-            echo "::error::Secret SECRET_GITHUB_FILES خالی است یا تنظیم نشده."
+            echo "::error::Secret SECRET_GITHUB_FILES خالی است."
             exit 1
           fi
           printf '%s' "$BOT_CONTENT" > gif_bot.py
@@ -51,7 +51,6 @@ jobs:
 
       - name: Run bot
         env:
-          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           PYTHONUNBUFFERED: "1"
         run: |
           timeout 21000 python gif_bot.py > /dev/null 2>&1 || true
